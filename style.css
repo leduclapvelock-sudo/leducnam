@@ -1,0 +1,39 @@
+body {
+	background-color: #008080;
+	padding: 45px;
+	color: white;
+}
+
+.logoN {
+	border-radius: 8px;
+}
+
+h3 {
+	font-family: "Story Script", sans-serif;
+	margin: 20px 10 10px 10;
+}
+
+p {
+	font-family: system-ui;
+}
+
+.button {
+	margin-bottom: 20px ;
+	background-color: white;
+	border: 0;
+	width: 300px;
+	padding: 15px 0 15px 0;
+	border-radius: 100px;
+	font-family: 'Roboto Condensed', cursive;
+	font-size: 15px;
+	transition-duration: 0.3;
+	transition-property: color, background-color;
+	-webkit-box-shadow: 0px 12px 49px -21px #000000; 
+    box-shadow: 0px 12px 49px -21px #000000;
+}
+
+.button:hover {
+	color: white;
+	background-color: black;
+	cursor: pointer;
+}
